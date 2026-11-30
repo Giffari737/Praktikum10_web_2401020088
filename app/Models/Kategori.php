@@ -6,7 +6,8 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Kategori extends Model
 {
-    protected $fillable = ['nama'];
+   protected $fillable = ['name', 'email', 'password'];
+   protected $hidden = ['password', 'remember_token'];
 
     public function bukus(): HasMany
     {
